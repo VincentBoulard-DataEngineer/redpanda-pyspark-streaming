@@ -1,0 +1,19 @@
+# Variables d'environnement
+.env
+.env.docker
+
+# Contenu des dossiers (mais on garde la structure)
+buffer/**
+checkpoints/**
+logs/**
+exports/**
+
+# On garde les .gitkeep
+!buffer/.gitkeep
+!checkpoints/.gitkeep
+!logs/.gitkeep
+!exports/.gitkeep
+
+# Python
+__pycache__/
+.venv/
